@@ -1,5 +1,7 @@
 Welcome to the ElectricCircuitsII-LAB01 wiki!
 
-# Objetive
+# Objective
 
-the objetive
+# How it went
+
+# Conclusions
